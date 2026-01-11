@@ -1,23 +1,14 @@
-import logo from './logo.svg';
 import './App.css';
+import StudentCrud from "./components/StudentCrud";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App center-screen">
+      <div className="card">
+        <h2 className="title">Student CRUD Application</h2>
+        <p className="subtitle">Manage students — add, edit, or remove records</p>
+        <StudentCrud />
+      </div>
     </div>
   );
 }
